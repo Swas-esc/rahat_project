@@ -1,0 +1,7 @@
+streamlit
+speechrecognition
+gtts
+pyttsx3
+audio-recorder-streamlit
+thefuzz
+python-levenshtein
